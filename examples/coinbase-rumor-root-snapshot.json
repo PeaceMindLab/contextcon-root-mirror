@@ -1,0 +1,22 @@
+{
+  "snapshot_id": "root_2026-12-25T09_57Z_001",
+  "timestamp": "2026-12-25T09:57:00Z",
+  "trigger_source": "muse-browser-x-feed",
+  "topic_key": "coinbase-christmas-exploit-amount",
+  "observation": "Unverified post claims $80M Coinbase withdrawal swapped to ~38k ETH",
+  "claim": "Potential bank/corporate hack",
+  "evidence_tier": "rumor",
+  "conflicting_claims": [
+    "Coinbase: deposit-processing bug patched, corporate cash only, customer funds not accessed, amount undisclosed"
+  ],
+  "who_benefits": "Actors farming panic / exploit-chasers if rumor treated as fact",
+  "provenance": {
+    "author": "Coin Bureau post / cited analyst claim",
+    "captured_by": "Muse Browser Operator",
+    "date": "2026-12-25",
+    "confidence": 0.2
+  },
+  "redactions_applied": true,
+  "prev_hash": "GENESIS",
+  "hash": "2931aee9f848b3d153312cce9df56ce6acbcbb60c8083c92949b0ceb727fcf48"
+}
